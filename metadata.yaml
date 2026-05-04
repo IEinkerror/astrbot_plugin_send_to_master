@@ -1,0 +1,7 @@
+name: send_to_master
+display_name: 发送给主人
+desc: 向主人发送消息的插件。支持文字、图片、表情等多种消息类型，支持多条消息合并转发。使用 /send_master 命令开始输入，*over 结束并转发，*nosend 取消。
+version: 1.0.0
+author: AstrBot
+repo: ""
+short_desc: 向主人发送消息，支持图文混排和合并转发

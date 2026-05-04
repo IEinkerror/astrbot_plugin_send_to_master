@@ -1,0 +1,14 @@
+{
+  "master_qq": {
+    "description": "接收消息的主人QQ号",
+    "type": "string",
+    "default": "",
+    "hint": "输入要接收消息的主人QQ号"
+  },
+  "master_name": {
+    "description": "主人显示名称",
+    "type": "string",
+    "default": "",
+    "hint": "在提示消息中显示的主人名称"
+  }
+}
